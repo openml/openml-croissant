@@ -13,7 +13,7 @@ classifiers = [
 ]
 dependencies = [
     "boto3==1.43.125",
-    "cachetools==7.3.0",
+    "cachetools==8.0.3",
     "fastapi==0.162.0",
     "mlcroissant==1.1.1",
     "langcodes==3.5.1",
